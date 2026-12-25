@@ -1,5 +1,7 @@
 # PigeonAgents-zh汉化补丁
-Pigeon Agents（都几把鸽们）简体中文汉化补丁：直接改写 pigeon.exe 字符参考https://github.com/aokamudedao/PigeonAgents-zh进行的更改
+Pigeon Agents（都几把鸽们）简体中文汉化补丁：直接改写 pigeon.exe 字符参考
+https://github.com/aokamudedao/PigeonAgents-zh
+进行的更改
 # Pigeon Agents 汉化补丁：Windows 一键脚本失效的根因与修复
 
 > 面向 [aokamudedao/PigeonAgents-zh](https://github.com/aokamudedao/PigeonAgents-zh/tree/main) 的 `应用补丁.bat` / `还原.bat` 修复记录，可作为 Issue、PR 说明或项目文档发布。
