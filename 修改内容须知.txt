@@ -1,0 +1,17 @@
+我对“应用补丁.bat”和“还原.bat”进行了更改后它可以直接已不需要放置在根目录的情况下使用，解压在pc电脑的随意文件路径都可进行对Pigeon Agents进行中文补丁修改
+
+
+先按win+R
+输入cmd，回车
+之后在cmd命令符输入下列内容（这一步是更新python环境）
+pip install capstone
+它会自行下载
+
+
+“PigeonAgents-zh-1.0.0.zip”出现问题为无法识别到“pigeon.exe”文件的问题，问题呈现时放置文件的方式是“G:\SteamLibrary\steamapps\common\Pigeon Agents\game\PigeonAgents-zh-1.0.0”把解压完的文件夹直接放置游戏根目录中对应的文件夹内
+
+其实最简单的方式是直接把文件路径更改之“应用补丁.bat”中
+就是把
+  set GD=%~1
+改成
+  set GD=游戏根目录\game
