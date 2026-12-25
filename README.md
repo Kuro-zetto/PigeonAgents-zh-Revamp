@@ -466,7 +466,7 @@ exit /b 1
 
 ---
 
-## 7. 玩家使用说明（可直接放进 README）
+## 7. 玩家使用说明
 
 1. 从 Steam 启动过一次《Pigeon Agents》，确认已生成 `game\pigeon.exe`。
 2. 解压本补丁，把 `PigeonAgents-zh-1.0.0` 文件夹整个放进游戏安装目录下的 `game` 文件夹，例如：
